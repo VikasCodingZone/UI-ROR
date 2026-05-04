@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  },
+  "scripts": {
+    "build": "esbuild frontend/src/main.jsx --bundle --sourcemap --format=esm --outdir=app/assets/builds --entry-names=application --public-path=/assets --loader:.js=jsx --jsx=automatic --watch"
+  }
+}
