@@ -66,5 +66,5 @@ group :test do
 end
 
 # gem "jsbundling-rails", "~> 1.3"
-gem "rack-cors", "~> 1.0"
+gem "rack-cors", "~> 3.0"
 gem "vite_rails"
