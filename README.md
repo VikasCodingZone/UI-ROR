@@ -22,3 +22,13 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+new commond add 
+
+bundle install
+
+bundle -v
+
+sudo bundle install
+
+rails s
+
